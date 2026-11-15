@@ -1,0 +1,42 @@
+# Operating-system artifacts
+.DS_Store
+Thumbs.db
+
+# Python environments and local configuration
+GSGxSCALES_env/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Python packaging/build artifacts
+*.egg-info/
+build/
+dist/
+
+# Coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebook runtime artifacts
+.ipynb_checkpoints/
+
+# Editor artifacts
+.idea/
+.vscode/
+*.swp
+
+# Workflow outputs
+results/

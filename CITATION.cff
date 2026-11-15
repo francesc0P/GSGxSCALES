@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use GSGxSCALES in your research, please cite the software as below."
+type: software
+title: "GSGxSCALES: Generalized sub-Gaussian Modeling across Scales"
+version: "1.0"
+authors:
+  - family-names: "Pierini"
+    given-names: "Francesco"
+    orcid: "https://orcid.org/0009-0007-6684-3333"
+    affiliation: "Department of Civil and Environmental Engineering, Politecnico di Milano, Piazza Leonardo da Vinci 32, Milano (MI), 20133, Italy"
+repository-code: "https://github.com/francesc0P/GSGxSCALES"
+license: "MIT"

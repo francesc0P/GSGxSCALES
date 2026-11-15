@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gsgscales"
+version = "1.0"
+description = "Python tools and guided notebook workflows for Generalized Sub-Gaussian modeling across spatial and temporal scales."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Francesco Pierini" },
+]
+keywords = [
+    "generalized-sub-gaussian",
+    "generalized-sub-gaussian-mixture",
+    "geostatistics",
+    "non-gaussian-modeling",
+    "spatial-statistics",
+    "spatial-increments",
+    "temporal-increments",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.26.4,<2",
+    "numba==0.60.0",
+    "pandas>=3.0.5,<3.1",
+    "scipy>=1.17,<1.18",
+    "matplotlib>=3.11.1,<3.12",
+    "ipykernel>=7.3,<8",
+    "ipympl>=0.10,<0.11",
+    "ipywidgets>=8.1.8,<9",
+    "notebook>=7.6,<8",
+]
+
+[project.urls]
+Repository = "https://github.com/francesc0P/GSGxSCALES"
+Documentation = "https://github.com/francesc0P/GSGxSCALES#readme"
+
+[tool.setuptools.packages.find]
+where = ["src"]
